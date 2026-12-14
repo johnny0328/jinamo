@@ -1,0 +1,102 @@
+units("mm")
+
+plinth = cyl(205, 14)
+  | move(0, 0, 7)
+  | mat("basalt", color=(0.13, 0.14, 0.16), metallic=0.1, roughness=0.85)
+
+toilet_base = cone(64, 50, 180)
+  | scale(1, 0.86, 1)
+  | move(0, 14, 104)
+  | mat("porcelain", color=(0.93, 0.94, 0.96), metallic=0.0, roughness=0.16)
+
+bowl = cyl(96, 92)
+  | shell(11, open_top=true)
+  | scale(1, 0.84, 1)
+  | move(0, 0, 234)
+  | mat("porcelain", color=(0.93, 0.94, 0.96), metallic=0.0, roughness=0.16)
+
+seat = torus(90, 12)
+  | scale(1, 0.84, 0.55)
+  | move(0, 0, 282)
+  | mat("porcelain", color=(0.93, 0.94, 0.96), metallic=0.0, roughness=0.16)
+
+tank = box(184, 88, 186)
+  | shell(11, open_top=true)
+  | move(0, 122, 272)
+  | mat("porcelain", color=(0.93, 0.94, 0.96), metallic=0.0, roughness=0.16)
+
+tank_lid = box(198, 100, 16)
+  | move(0, 122, 372)
+  | mat("porcelain", color=(0.93, 0.94, 0.96), metallic=0.0, roughness=0.16)
+
+flush = cyl(7, 34, axis=x)
+  | move(-70, 76, 340)
+  | mat("chrome", color=(0.80, 0.83, 0.86), metallic=0.95, roughness=0.15)
+
+pelvis = sphere(58)
+  | scale(1.05, 0.85, 0.72)
+  | move(0, 0, 315)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+torso = tube([(0, 5, 320), (0, -35, 430)], r=48)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+chest = sphere(56)
+  | scale(1.15, 0.8, 0.85)
+  | move(0, -45, 430)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+shoulders = sphere(40)
+  | scale(1.7, 0.75, 0.7)
+  | move(0, -52, 455)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+neck = tube([(0, -60, 470), (0, -78, 505)], r=17)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+head = sphere(36)
+  | scale(0.95, 1.0, 1.05)
+  | move(0, -92, 525)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+jaw = sphere(22)
+  | scale(1.0, 0.9, 0.7)
+  | move(0, -108, 502)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+nose = cone(7, 2, 20)
+  | rot(90, 0, 0)
+  | move(0, -130, 524)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+r_upper_arm = tube([(55, -52, 450), (78, -155, 305)], r=21)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+r_forearm = tube([(78, -155, 305), (15, -108, 495)], r=18)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+r_fist = sphere(23)
+  | move(15, -108, 495)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+l_upper_arm = tube([(-55, -52, 450), (-82, -140, 330)], r=21)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+l_forearm = tube([(-82, -140, 330), (-78, -158, 305)], r=18)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+l_hand = sphere(22)
+  | move(-78, -158, 305)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+r_thigh = tube([(32, 0, 310), (78, -155, 295)], r=31)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+r_shin = tube([(78, -155, 288), (88, -100, 52)], r=23)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+r_foot = box(48, 92, 28)
+  | move(88, -128, 28)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+
+l_thigh = tube([(-32, 0, 310), (-78, -155, 295)], r=31)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+l_shin = tube([(-78, -155, 288), (-88, -100, 52)], r=23)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)
+l_foot = box(48, 92, 28)
+  | move(-88, -128, 28)
+  | mat("bronze", color=(0.56, 0.38, 0.22), metallic=0.82, roughness=0.42)

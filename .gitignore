@@ -1,0 +1,22 @@
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Rust
+target/
+
+# Node
+node_modules/
+
+# Local secrets (never commit tokens)
+.env
+*.token
